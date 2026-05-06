@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.log
+
+# Saved model binaries (large files)
+saved_models/*.pkl
+ml/saved_models/*.pkl
+
+# Keep CSV corpus files
+!saved_models/*.csv
+!ml/saved_models/*.csv
+
+# Node
+node_modules/
+backend/uploads/
+
+# Environment secrets
+.env
+backend/.env
+
+# React build
+frontend/build/
+
+# OS
+.DS_Store
+Thumbs.db

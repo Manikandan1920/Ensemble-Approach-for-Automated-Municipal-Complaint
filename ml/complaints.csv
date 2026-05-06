@@ -1,0 +1,501 @@
+complaint_id,complaint_text,category,priority,date,resolution_days,status
+CMP1361,Overflowing dustbins near New Colony market — maintenance required,Garbage,Medium,2023-10-05,8,Pending
+CMP1073,Suggestion to upgrade water pipelines on Temple street,Water,Low,2023-10-26,22,In Progress
+CMP1374,Minor damage to dustbin near Green Park — replace requested,Garbage,Low,2023-03-29,15,In Progress
+CMP1155,Frequent power cuts in Sector 12 — maintenance required,Electricity,Medium,2023-10-16,10,Pending
+CMP1104,Exposed wire near Station Road park — dangerous for children,Electricity,High,2024-03-06,1,In Progress
+CMP1394,Cleaning request for MK Nagar market area,Garbage,Low,2024-01-27,25,In Progress
+CMP1377,Suggestion to upgrade garbage collection in Bus Stand,Garbage,Low,2023-09-12,11,In Progress
+CMP1124,Sparking from electric pole on Nehru street in New Colony,Electricity,High,2024-05-08,3,In Progress
+CMP1068,Request to install water meter in Old Town,Water,Low,2023-04-15,21,In Progress
+CMP1450,Drainage issue near Station Road causing waterlogging — problem,General,Medium,2023-08-22,7,In Progress
+CMP1009,Sewage overflow on School street mixing with drinking water in Old Town,Water,High,2023-04-09,3,In Progress
+CMP1194,Inquiry about electricity bill for Green Park residents,Electricity,Low,2023-09-15,15,In Progress
+CMP1406,Explosion heard near construction site in Station Road,General,High,2024-01-05,3,In Progress
+CMP1084,Request to install water meter in Old Town,Water,Low,2023-08-11,30,Pending
+CMP1371,Feedback on garbage collection improvement in New Colony,Garbage,Low,2024-04-03,27,Pending
+CMP1388,Request to install dustbin near Station Road park,Garbage,Low,2023-09-16,23,Pending
+CMP1495,Repaint public walls on Main street — improvement request,General,Low,2023-09-30,28,Pending
+CMP1030,Open manhole near water line on Main street in Civil Lines,Water,High,2024-04-29,3,Resolved
+CMP1316,Dangerous open garbage pit near Station Road school — accident risk,Garbage,High,2023-12-31,1,In Progress
+CMP1408,Dangerous stray dogs attacking people in MK Nagar — emergency,General,High,2023-06-10,2,Pending
+CMP1490,Inquiry about encroachment rules near Station Road,General,Low,2023-03-28,22,Resolved
+CMP1491,Feedback on public space improvement in Market Area,General,Low,2023-11-25,28,Resolved
+CMP1280,Request to repaint road markings on School in Green Park,Road,Low,2023-02-15,22,Pending
+CMP1356,Broken garbage bin on Patel street — repair needed,Garbage,Medium,2024-01-12,4,Resolved
+CMP1076,Request to install water meter in New Colony,Water,Low,2024-01-19,30,Resolved
+CMP1461,Encroachment on public land near Civil Lines — repair needed,General,Medium,2023-05-22,5,Resolved
+CMP1497,Sewage overflow mixing with garbage near MK Nagar — dangerous,Garbage,High,2023-05-04,1,In Progress
+CMP1211,Severe damage to Shivaji road near Old Town after flooding,Road,High,2023-07-22,3,Pending
+CMP1101,Dangerous exposed electric wires near Station Road school,Electricity,High,2023-09-29,3,In Progress
+CMP1334,Garbage truck not coming to Sector 12 — problem for 2 days,Garbage,Medium,2023-05-04,6,In Progress
+CMP1475,Feedback on public space improvement in Market Area,General,Low,2023-05-05,23,Pending
+CMP1336,Garbage not collected in Market Area for 3 days — problem,Garbage,Medium,2024-02-03,10,In Progress
+CMP1440,Streetlight off near Old Town park — problem for residents,General,Medium,2023-09-15,9,In Progress
+CMP1173,Information needed about electricity outage schedule for Green Park,Electricity,Low,2024-05-11,26,Resolved
+CMP1002,Toxic smell coming from water supply in Sector 12 — emergency situation,Water,High,2023-09-16,1,In Progress
+CMP1333,Waste piling up near Station Road school for 7 days — issue,Garbage,Medium,2023-05-10,6,In Progress
+CMP1409,Fire near public building in Green Park — emergency situation,General,High,2023-09-14,2,In Progress
+CMP1070,Minor damage to water tap near MK Nagar — replace requested,Water,Low,2023-01-02,12,Pending
+CMP1209,Open manhole on Park road in Old Town — accident risk,Road,High,2023-07-16,1,Pending
+CMP1063,Water supply delay in Market Area — slow service from department,Water,Medium,2023-03-09,6,Pending
+CMP1384,Request for new garbage bin on Shivaji street in MK Nagar,Garbage,Low,2023-03-14,18,Resolved
+CMP1093,Information needed about water supply schedule for Bus Stand,Water,Low,2023-08-15,25,Pending
+CMP1485,Information needed about construction rules in Station Road,General,Low,2023-06-10,22,Pending
+CMP1185,Suggestion to upgrade streetlights on Temple street,Electricity,Low,2024-03-03,24,Pending
+CMP1033,Low pressure in water supply at Bus Stand since 4 days,Water,Medium,2024-01-22,8,In Progress
+CMP1077,Information needed about water supply schedule for Civil Lines,Water,Low,2023-01-13,24,Resolved
+CMP1000,There is a burst pipe near MK Nagar causing flooding on Main street,Water,High,2023-04-25,1,Resolved
+CMP1011,Severe damage to water pipeline near MK Nagar causing flooding,Water,High,2023-11-22,2,Pending
+CMP1415,Emergency: collapsed structure near Old Town on Patel street,General,High,2023-09-03,2,Pending
+CMP1022,Open manhole near water line on Market street in Green Park,Water,High,2023-07-17,1,Pending
+CMP1072,Request for new water connection in Lake View,Water,Low,2023-02-08,14,In Progress
+CMP1182,Minor damage to electric pole near Bus Stand — replace requested,Electricity,Low,2023-10-10,20,Resolved
+CMP1131,Short circuit in transformer near Lake View causing fire,Electricity,High,2024-05-06,2,Pending
+CMP1410,Accident near Station Road due to fallen tree on Main road,General,High,2023-04-17,3,In Progress
+CMP1193,Suggestion to upgrade streetlights on Station street,Electricity,Low,2023-07-17,23,In Progress
+CMP1055,Water supply delay in Green Park — slow service from department,Water,Medium,2024-03-11,4,Resolved
+CMP1148,Electricity meter broken in Bus Stand — not working properly,Electricity,Medium,2023-02-21,6,Resolved
+CMP1018,Toxic smell coming from water supply in Station Road — emergency situation,Water,High,2023-05-07,1,In Progress
+CMP1204,Dangerous collapsed road section near Green Park — emergency repair needed,Road,High,2023-11-09,1,Pending
+CMP1078,Minor damage to water tap near New Colony — replace requested,Water,Low,2023-03-23,19,In Progress
+CMP1494,Minor damage to park bench near Sector 12 — replace requested,General,Low,2023-07-11,25,Resolved
+CMP1262,Road damage near Sector 12 — slow service from public works,Road,Medium,2023-04-03,4,Pending
+CMP1323,Severe damage from flooding spreading garbage on Park street,Garbage,High,2023-01-03,3,Resolved
+CMP1483,Feedback on public space improvement in Lake View,General,Low,2023-06-07,22,Pending
+CMP1079,Cleaning request for water tank in MK Nagar,Water,Low,2023-04-24,26,Resolved
+CMP1039,Water supply delay in MK Nagar — slow service from department,Water,Medium,2023-12-09,6,Pending
+CMP1451,Stray dogs issue in Sector 12 — not working after complaint,General,Medium,2024-02-18,9,Pending
+CMP1046,No water supply to Lake View apartments — problem persists for 5 days,Water,Medium,2023-05-08,7,Resolved
+CMP1238,Road damage near Sector 12 — slow service from public works,Road,Medium,2023-10-04,5,Pending
+CMP1391,Complaint about noise from garbage truck in Sector 12 at night,Garbage,Low,2024-03-27,15,Pending
+CMP1352,Garbage not collected in Station Road for 3 days — problem,Garbage,Medium,2023-05-01,4,In Progress
+CMP1341,Waste piling up near Old Town school for 1 days — issue,Garbage,Medium,2023-12-02,10,Pending
+CMP1277,Information needed about road widening project in Sector 12,Road,Low,2024-04-16,25,Resolved
+CMP1290,Inquiry about road repair schedule for MK Nagar,Road,Low,2023-01-20,25,Resolved
+CMP1317,Explosion risk from gas buildup in garbage dump near MK Nagar,Garbage,High,2023-05-20,1,Pending
+CMP1304,Toxic smell from garbage dump near Green Park — emergency cleanup needed,Garbage,High,2023-12-10,3,Pending
+CMP1268,Request to install new footpath near Green Park park,Road,Low,2023-12-12,12,Resolved
+CMP1069,Information needed about water supply schedule for Old Town,Water,Low,2024-04-08,19,Resolved
+CMP1455,Illegal construction in Sector 12 — problem reported 7 days ago,General,Medium,2024-01-29,5,Resolved
+CMP1465,Suggestion to upgrade public toilet near Lake View,General,Low,2023-04-22,28,Resolved
+CMP1154,No electricity in MK Nagar since 7 days — repair needed,Electricity,Medium,2023-02-07,7,In Progress
+CMP1082,Inquiry about water bill for Old Town residents,Water,Low,2023-12-14,23,In Progress
+CMP1477,Information needed about construction rules in MK Nagar,General,Low,2023-05-18,12,Pending
+CMP1172,Request to install new streetlight near Green Park park,Electricity,Low,2024-04-14,25,Pending
+CMP1321,Sewage overflow mixing with garbage near Civil Lines — dangerous,Garbage,High,2024-03-05,1,In Progress
+CMP1090,Inquiry about water bill for Old Town residents,Water,Low,2023-08-04,17,In Progress
+CMP1180,Request to install new streetlight near Station Road park,Electricity,Low,2023-10-09,19,Resolved
+CMP1414,Explosion heard near construction site in Old Town,General,High,2024-04-27,1,Pending
+CMP1312,Toxic smell from garbage dump near Station Road — emergency cleanup needed,Garbage,High,2023-06-08,1,Pending
+CMP1278,Minor damage to divider on School — replace requested,Road,Low,2023-07-27,29,In Progress
+CMP1381,Information needed about garbage collection schedule for New Colony,Garbage,Low,2024-03-17,21,In Progress
+CMP1472,Request for park improvement near Lake View,General,Low,2023-04-05,23,In Progress
+CMP1362,Drainage issue due to garbage blocking drain on Nehru street,Garbage,Medium,2023-07-05,10,In Progress
+CMP1324,Dangerous open garbage pit near Sector 12 school — accident risk,Garbage,High,2023-10-08,1,In Progress
+CMP1431,Illegal construction in Station Road — problem reported 4 days ago,General,Medium,2023-02-27,10,Pending
+CMP1347,Garbage collection delay in Old Town — slow service,Garbage,Medium,2024-01-03,8,Pending
+CMP1086,Minor damage to water tap near Bus Stand — replace requested,Water,Low,2023-12-29,12,Pending
+CMP1075,Feedback on water quality improvement in Sector 12,Water,Low,2023-12-08,18,Resolved
+CMP1438,Mosquito breeding in stagnant water in Old Town — slow service,General,Medium,2023-05-14,4,In Progress
+CMP1015,Emergency: burst pipe flooding Patel street in Market Area,Water,High,2023-04-28,1,Resolved
+CMP1249,Broken footpath near Old Town — maintenance required,Road,Medium,2023-08-09,8,Resolved
+CMP1433,Broken public toilet near New Colony — maintenance required,General,Medium,2024-01-23,9,Resolved
+CMP1019,Severe damage to water pipeline near Market Area causing flooding,Water,High,2023-10-27,3,Pending
+CMP1322,Fire in garbage dump near New Colony park — emergency,Garbage,High,2023-05-27,1,Pending
+CMP1332,Broken garbage bin on Temple street — repair needed,Garbage,Medium,2023-01-11,8,Pending
+CMP1056,No water supply in MK Nagar for 2 days — issue not resolved,Water,Medium,2024-03-17,9,Resolved
+CMP1301,Explosion risk from gas buildup in garbage dump near Green Park,Garbage,High,2023-12-24,3,In Progress
+CMP1229,Road flooding near Market Area causing dangerous conditions on Market,Road,High,2024-01-08,3,Resolved
+CMP1331,Garbage collection delay in MK Nagar — slow service,Garbage,Medium,2024-05-03,4,In Progress
+CMP1132,Electricity meter broken in Station Road — not working properly,Electricity,Medium,2024-01-11,5,In Progress
+CMP1137,Streetlight off on Nehru street for 8 days — problem,Electricity,Medium,2023-07-01,5,Pending
+CMP1423,Emergency: collapsed structure near Station Road on Gandhi street,General,High,2024-05-08,1,In Progress
+CMP1335,Leakage from garbage bin near MK Nagar — maintenance required,Garbage,Medium,2023-01-23,5,Pending
+CMP1025,Sewage overflow on Gandhi street mixing with drinking water in New Colony,Water,High,2023-03-22,2,Pending
+CMP1464,Request for park improvement near Station Road,General,Low,2024-01-15,18,Resolved
+CMP1281,Suggestion for speed breaker installation on Patel street,Road,Low,2023-07-25,29,In Progress
+CMP1247,Divider broken on Gandhi road — issue reported 3 days ago,Road,Medium,2023-11-16,6,In Progress
+CMP1237,Speed breaker broken on Station — repair needed urgently,Road,Medium,2024-04-06,10,In Progress
+CMP1117,Dangerous exposed electric wires near Green Park school,Electricity,High,2023-05-14,1,Pending
+CMP1042,Water leakage on Gandhi street — repair needed urgently,Water,Medium,2023-08-09,9,Pending
+CMP1220,Dangerous collapsed road section near MK Nagar — emergency repair needed,Road,High,2024-01-22,1,Resolved
+CMP1176,Request for new electricity connection in Old Town,Electricity,Low,2023-08-21,12,Resolved
+CMP1320,Toxic smell from garbage dump near Market Area — emergency cleanup needed,Garbage,High,2023-02-11,2,Pending
+CMP1153,Streetlight off on Station street for 3 days — problem,Electricity,Medium,2023-05-10,4,Pending
+CMP1231,Divider broken on Station road — issue reported 4 days ago,Road,Medium,2023-08-16,7,Resolved
+CMP1227,Severe damage to Shivaji road near Sector 12 after flooding,Road,High,2023-02-19,1,Resolved
+CMP1417,Fire near public building in Market Area — emergency situation,General,High,2024-05-03,2,Resolved
+CMP1203,Severe damage to Nehru road near Lake View after flooding,Road,High,2023-07-30,3,In Progress
+CMP1126,Fire from electrical panel near Old Town — emergency situation,Electricity,High,2024-04-27,2,In Progress
+CMP1329,Sewage overflow mixing with garbage near Civil Lines — dangerous,Garbage,High,2023-01-01,2,In Progress
+CMP1031,Emergency: burst pipe flooding Park street in MK Nagar,Water,High,2024-01-28,3,Resolved
+CMP1113,Electric shock reported near Patel street in Station Road,Electricity,High,2023-09-06,2,Resolved
+CMP1470,Minor damage to park bench near Bus Stand — replace requested,General,Low,2023-09-11,28,Resolved
+CMP1271,Cleaning request for Gandhi road in Lake View,Road,Low,2023-09-07,29,In Progress
+CMP1140,Electricity meter broken in Lake View — not working properly,Electricity,Medium,2023-05-04,10,In Progress
+CMP1057,Low pressure in water supply at Lake View since 10 days,Water,Medium,2023-10-24,5,In Progress
+CMP1192,Request for new electricity connection in Civil Lines,Electricity,Low,2023-04-30,23,Pending
+CMP1024,There is a burst pipe near Sector 12 causing flooding on Gandhi street,Water,High,2024-01-29,2,In Progress
+CMP1017,Sewage overflow on Patel street mixing with drinking water in New Colony,Water,High,2024-03-28,2,In Progress
+CMP1265,Suggestion for speed breaker installation on Gandhi street,Road,Low,2023-07-12,17,Pending
+CMP1066,Inquiry about water bill for Sector 12 residents,Water,Low,2024-04-25,14,Resolved
+CMP1208,Collapsed road on School near New Colony — dangerous for vehicles,Road,High,2024-05-07,3,Pending
+CMP1479,Repaint public walls on Patel street — improvement request,General,Low,2024-03-21,17,Pending
+CMP1094,Minor damage to water tap near Civil Lines — replace requested,Water,Low,2023-12-04,16,Resolved
+CMP1253,Speed breaker broken on Nehru — repair needed urgently,Road,Medium,2023-02-16,4,Resolved
+CMP1266,Inquiry about road repair schedule for Station Road,Road,Low,2023-06-09,22,In Progress
+CMP1023,Emergency: burst pipe flooding Park street in Bus Stand,Water,High,2024-05-12,2,In Progress
+CMP1222,Burst pipe under Shivaji road causing road collapse near Sector 12,Road,High,2023-08-21,1,Pending
+CMP1261,Speed breaker broken on School — repair needed urgently,Road,Medium,2023-11-26,9,In Progress
+CMP1426,Accident near Bus Stand due to fallen tree on Patel road,General,High,2024-01-06,3,Resolved
+CMP1005,Gas leakage smell detected near water pumping station in Sector 12,Water,High,2023-05-23,2,Resolved
+CMP1116,Sparking from electric pole on School street in Bus Stand,Electricity,High,2023-11-26,1,Pending
+CMP1045,Broken water pipeline on Patel street needs repair,Water,Medium,2023-08-18,8,Resolved
+CMP1016,There is a burst pipe near New Colony causing flooding on Market street,Water,High,2023-04-19,1,In Progress
+CMP1462,Minor damage to park bench near MK Nagar — replace requested,General,Low,2024-01-28,30,Resolved
+CMP1357,Waste piling up near Station Road school for 7 days — issue,Garbage,Medium,2023-03-02,8,Pending
+CMP1003,Severe damage to water pipeline near Sector 12 causing flooding,Water,High,2023-11-29,3,In Progress
+CMP1218,Accident occurred due to pothole on Station road in Market Area,Road,High,2024-04-12,3,Pending
+CMP1405,Toxic smell from construction site near Bus Stand — danger,General,High,2023-01-27,3,In Progress
+CMP1060,Water meter not working in New Colony — maintenance required,Water,Medium,2023-03-09,7,In Progress
+CMP1110,Fire from electrical panel near Lake View — emergency situation,Electricity,High,2023-01-11,3,In Progress
+CMP1318,Toxic waste dumped near Market Area — emergency situation,Garbage,High,2024-04-29,1,Resolved
+CMP1428,Open manhole near Station Road park — dangerous for pedestrians,General,High,2023-01-05,1,Pending
+CMP1029,Gas leakage smell detected near water pumping station in Station Road,Water,High,2024-03-25,2,Pending
+CMP1437,Encroachment on public land near Lake View — repair needed,General,Medium,2023-05-17,10,Pending
+CMP1471,Repaint public walls on Market street — improvement request,General,Low,2023-12-23,21,Pending
+CMP1026,Toxic smell coming from water supply in Sector 12 — emergency situation,Water,High,2023-09-17,1,Resolved
+CMP1007,Emergency: burst pipe flooding Station street in New Colony,Water,High,2024-02-18,2,Resolved
+CMP1453,Encroachment on public land near Civil Lines — repair needed,General,Medium,2023-08-05,4,Pending
+CMP1108,Sparking from electric pole on Nehru street in Lake View,Electricity,High,2023-08-01,1,Pending
+CMP1037,Broken water pipeline on Patel street needs repair,Water,Medium,2023-12-29,4,In Progress
+CMP1157,Transformer issue in Bus Stand causing power outage — delay in repair,Electricity,Medium,2024-02-02,5,In Progress
+CMP1489,Suggestion to upgrade public toilet near Station Road,General,Low,2024-01-26,19,Pending
+CMP1118,Fire from electrical panel near New Colony — emergency situation,Electricity,High,2023-06-22,2,Pending
+CMP1114,Live wire fallen on Station road in Lake View — emergency,Electricity,High,2023-03-26,3,Pending
+CMP1175,Repaint electric poles on Nehru street — improvement request,Electricity,Low,2023-12-22,24,Pending
+CMP1373,Information needed about garbage collection schedule for Old Town,Garbage,Low,2023-09-15,13,In Progress
+CMP1181,Information needed about electricity outage schedule for Old Town,Electricity,Low,2023-01-15,14,In Progress
+CMP1144,Power cut in Lake View for 6 days — issue not resolved,Electricity,Medium,2023-12-26,6,Pending
+CMP1369,Suggestion to upgrade garbage collection in Bus Stand,Garbage,Low,2023-09-15,24,Resolved
+CMP1390,Minor damage to dustbin near Old Town — replace requested,Garbage,Low,2023-05-27,26,In Progress
+CMP1195,Feedback on power supply improvement in New Colony,Electricity,Low,2023-09-27,14,Pending
+CMP1404,Open manhole near Sector 12 park — dangerous for pedestrians,General,High,2024-05-10,2,In Progress
+CMP1275,Feedback on road quality improvement near Lake View,Road,Low,2023-09-30,23,In Progress
+CMP1454,Mosquito breeding in stagnant water in MK Nagar — slow service,General,Medium,2024-04-23,4,Pending
+CMP1141,Transformer issue in Station Road causing power outage — delay in repair,Electricity,Medium,2023-01-09,10,Resolved
+CMP1365,Information needed about garbage collection schedule for Market Area,Garbage,Low,2023-02-03,13,Pending
+CMP1067,Feedback on water quality improvement in Old Town,Water,Low,2023-03-21,28,Pending
+CMP1210,Accident occurred due to pothole on Patel road in MK Nagar,Road,High,2023-07-03,3,In Progress
+CMP1168,Request for new electricity connection in Station Road,Electricity,Low,2023-09-14,19,In Progress
+CMP1493,Information needed about construction rules in Lake View,General,Low,2023-12-29,13,Resolved
+CMP1375,Complaint about noise from garbage truck in Bus Stand at night,Garbage,Low,2023-01-22,29,Resolved
+CMP1400,Dangerous stray dogs attacking people in Green Park — emergency,General,High,2023-03-25,2,Pending
+CMP1272,Request to repaint road markings on Main in Old Town,Road,Low,2023-11-03,23,Resolved
+CMP1109,Dangerous exposed electric wires near New Colony school,Electricity,High,2023-02-01,2,Resolved
+CMP1248,Pothole on Temple road in Bus Stand — repair needed,Road,Medium,2023-11-02,7,In Progress
+CMP1145,Streetlight off on Shivaji street for 5 days — problem,Electricity,Medium,2023-03-03,5,In Progress
+CMP1092,Request to install water meter in Market Area,Water,Low,2023-04-18,20,Pending
+CMP1152,Power cut in MK Nagar for 10 days — issue not resolved,Electricity,Medium,2023-08-29,6,Pending
+CMP1367,Complaint about noise from garbage truck in Bus Stand at night,Garbage,Low,2023-11-25,21,Resolved
+CMP1467,Feedback on public space improvement in Bus Stand,General,Low,2024-01-31,30,In Progress
+CMP1083,Feedback on water quality improvement in New Colony,Water,Low,2023-04-02,19,In Progress
+CMP1245,Speed breaker broken on Park — repair needed urgently,Road,Medium,2023-12-18,7,Resolved
+CMP1165,Information needed about electricity outage schedule for Bus Stand,Electricity,Low,2023-10-06,14,Resolved
+CMP1163,Frequent power cuts in Old Town — maintenance required,Electricity,Medium,2023-12-28,6,Pending
+CMP1199,Emergency: collapsed road blocking Temple in Station Road,Road,High,2023-02-05,3,Resolved
+CMP1228,Dangerous collapsed road section near Market Area — emergency repair needed,Road,High,2023-07-09,2,In Progress
+CMP1074,Inquiry about water bill for Green Park residents,Water,Low,2023-06-07,12,Pending
+CMP1478,Minor damage to park bench near Bus Stand — replace requested,General,Low,2023-04-07,13,In Progress
+CMP1358,Garbage truck not coming to Old Town — problem for 4 days,Garbage,Medium,2023-05-27,8,In Progress
+CMP1250,Road waterlogging in MK Nagar during rains — drainage issue,Road,Medium,2023-08-20,7,Resolved
+CMP1119,Explosion in transformer near Old Town — severe damage reported,Electricity,High,2023-08-29,1,Resolved
+CMP1310,Toxic waste dumped near Bus Stand — emergency situation,Garbage,High,2023-07-30,1,Pending
+CMP1299,Severe damage from flooding spreading garbage on Market street,Garbage,High,2024-01-06,2,In Progress
+CMP1255,Divider broken on Temple road — issue reported 1 days ago,Road,Medium,2024-05-04,8,In Progress
+CMP1354,Drainage issue due to garbage blocking drain on Park street,Garbage,Medium,2023-08-16,6,Resolved
+CMP1399,Emergency: collapsed structure near Station Road on Temple street,General,High,2023-11-07,1,In Progress
+CMP1225,Open manhole on School road in New Colony — accident risk,Road,High,2023-02-02,3,In Progress
+CMP1353,Overflowing dustbins near New Colony market — maintenance required,Garbage,Medium,2023-01-17,8,In Progress
+CMP1234,Road waterlogging in Station Road during rains — drainage issue,Road,Medium,2023-11-24,9,In Progress
+CMP1382,Minor damage to dustbin near New Colony — replace requested,Garbage,Low,2024-01-25,15,Pending
+CMP1274,Inquiry about road repair schedule for Old Town,Road,Low,2023-01-04,14,Pending
+CMP1036,Water meter not working in MK Nagar — maintenance required,Water,Medium,2023-10-11,8,Resolved
+CMP1196,Request to install new streetlight near Sector 12 park,Electricity,Low,2023-02-08,15,Pending
+CMP1139,Frequent power cuts in Market Area — maintenance required,Electricity,Medium,2023-02-13,5,Resolved
+CMP1364,Request to install dustbin near Sector 12 park,Garbage,Low,2023-07-08,29,Pending
+CMP1244,Road construction debris blocking Temple for 5 days — delay,Road,Medium,2023-11-26,7,Resolved
+CMP1439,Illegal construction in New Colony — problem reported 1 days ago,General,Medium,2023-03-02,9,Pending
+CMP1286,Minor damage to divider on Nehru — replace requested,Road,Low,2024-01-22,25,In Progress
+CMP1059,Drainage issue near Bus Stand causing water stagnation,Water,Medium,2023-04-15,6,In Progress
+CMP1111,Explosion in transformer near Lake View — severe damage reported,Electricity,High,2023-06-02,2,Pending
+CMP1089,Suggestion to upgrade water pipelines on Temple street,Water,Low,2023-06-17,24,Pending
+CMP1436,Noise pollution from construction in Green Park — issue for 6 days,General,Medium,2023-01-04,5,Pending
+CMP1006,Open manhole near water line on Station street in Civil Lines,Water,High,2023-07-14,1,Resolved
+CMP1360,Garbage not collected in Station Road for 8 days — problem,Garbage,Medium,2024-02-19,4,In Progress
+CMP1346,Drainage issue due to garbage blocking drain on Shivaji street,Garbage,Medium,2023-02-10,4,Pending
+CMP1338,Drainage issue due to garbage blocking drain on Main street,Garbage,Medium,2023-01-23,5,Resolved
+CMP1158,Streetlight off near Lake View park — safety issue,Electricity,Medium,2024-03-16,6,In Progress
+CMP1150,Streetlight off near Market Area park — safety issue,Electricity,Medium,2024-05-13,4,Resolved
+CMP1177,Suggestion to upgrade streetlights on Shivaji street,Electricity,Low,2024-05-11,14,Pending
+CMP1393,Suggestion to upgrade garbage collection in Bus Stand,Garbage,Low,2023-10-11,22,Pending
+CMP1184,Request for new electricity connection in Station Road,Electricity,Low,2024-04-22,26,In Progress
+CMP1449,Broken public toilet near Bus Stand — maintenance required,General,Medium,2023-08-17,8,Resolved
+CMP1010,Toxic smell coming from water supply in MK Nagar — emergency situation,Water,High,2023-02-10,2,Resolved
+CMP1380,Request to install dustbin near Green Park park,Garbage,Low,2023-08-26,26,Resolved
+CMP1103,Explosion in transformer near Market Area — severe damage reported,Electricity,High,2024-04-04,2,Resolved
+CMP1081,Suggestion to upgrade water pipelines on Market street,Water,Low,2024-03-18,19,Resolved
+CMP1038,No water supply to Sector 12 apartments — problem persists for 2 days,Water,Medium,2024-03-16,4,Pending
+CMP1314,Fire in garbage dump near Lake View park — emergency,Garbage,High,2024-05-09,2,Resolved
+CMP1167,Repaint electric poles on School street — improvement request,Electricity,Low,2023-08-13,20,Resolved
+CMP1469,Information needed about construction rules in Civil Lines,General,Low,2023-02-01,19,In Progress
+CMP1296,Request to repaint road markings on Park in Station Road,Road,Low,2023-11-09,27,Resolved
+CMP1474,Inquiry about encroachment rules near Green Park,General,Low,2023-07-31,28,Pending
+CMP1198,Burst pipe under Temple road causing road collapse near New Colony,Road,High,2023-11-17,2,In Progress
+CMP1297,Sewage overflow mixing with garbage near New Colony — dangerous,Garbage,High,2023-07-29,2,Pending
+CMP1416,Dangerous stray dogs attacking people in Market Area — emergency,General,High,2023-10-21,1,In Progress
+CMP1146,No electricity in Civil Lines since 2 days — repair needed,Electricity,Medium,2023-10-02,9,In Progress
+CMP1392,Request for new garbage bin on Market street in New Colony,Garbage,Low,2023-07-25,12,Resolved
+CMP1147,Frequent power cuts in Green Park — maintenance required,Electricity,Medium,2023-09-05,9,Pending
+CMP1447,Illegal construction in Market Area — problem reported 10 days ago,General,Medium,2023-03-18,8,Resolved
+CMP1287,Cleaning request for Park road in Bus Stand,Road,Low,2023-06-15,30,In Progress
+CMP1123,Short circuit in transformer near MK Nagar causing fire,Electricity,High,2023-12-25,2,Pending
+CMP1368,Request for new garbage bin on Park street in Station Road,Garbage,Low,2023-03-07,22,In Progress
+CMP1096,Request for new water connection in Old Town,Water,Low,2023-01-13,15,Resolved
+CMP1143,Power cut affecting Bus Stand residents — slow service from department,Electricity,Medium,2023-09-29,8,Pending
+CMP1239,Divider broken on Gandhi road — issue reported 1 days ago,Road,Medium,2023-01-08,5,Pending
+CMP1442,Drainage issue near Civil Lines causing waterlogging — problem,General,Medium,2023-08-21,5,In Progress
+CMP1097,Suggestion to upgrade water pipelines on Park street,Water,Low,2023-08-22,13,Pending
+CMP1407,Emergency: collapsed structure near Lake View on Nehru street,General,High,2023-10-21,1,In Progress
+CMP1122,Live wire fallen on Nehru road in Bus Stand — emergency,Electricity,High,2023-08-31,1,In Progress
+CMP1183,Repaint electric poles on Market street — improvement request,Electricity,Low,2024-03-06,18,Resolved
+CMP1202,Accident occurred due to pothole on Station road in Sector 12,Road,High,2023-07-03,2,Pending
+CMP1246,Road damage near Station Road — slow service from public works,Road,Medium,2023-06-14,4,In Progress
+CMP1305,Sewage overflow mixing with garbage near Market Area — dangerous,Garbage,High,2023-06-08,2,Resolved
+CMP1298,Fire in garbage dump near Bus Stand park — emergency,Garbage,High,2023-06-18,1,Resolved
+CMP1351,Leakage from garbage bin near Green Park — maintenance required,Garbage,Medium,2023-11-08,10,In Progress
+CMP1386,Cleaning request for Green Park market area,Garbage,Low,2023-04-08,21,Resolved
+CMP1395,Feedback on garbage collection improvement in Old Town,Garbage,Low,2023-03-07,14,Resolved
+CMP1284,Request to install new footpath near Civil Lines park,Road,Low,2023-05-01,15,Resolved
+CMP1125,Dangerous exposed electric wires near MK Nagar school,Electricity,High,2023-10-24,1,Resolved
+CMP1302,Toxic waste dumped near Lake View — emergency situation,Garbage,High,2024-04-25,3,Resolved
+CMP1223,Emergency: collapsed road blocking School in Old Town,Road,High,2024-04-26,3,Pending
+CMP1418,Accident near Old Town due to fallen tree on Main road,General,High,2023-02-10,3,Pending
+CMP1219,Severe damage to Shivaji road near Green Park after flooding,Road,High,2024-01-18,2,Pending
+CMP1129,Electric shock reported near Main street in Bus Stand,Electricity,High,2023-08-08,3,In Progress
+CMP1420,Open manhole near Old Town park — dangerous for pedestrians,General,High,2023-02-25,1,In Progress
+CMP1289,Suggestion for speed breaker installation on Shivaji street,Road,Low,2023-06-30,12,In Progress
+CMP1444,Noise pollution from construction in Market Area — issue for 4 days,General,Medium,2024-01-22,9,In Progress
+CMP1376,Request for new garbage bin on Main street in MK Nagar,Garbage,Low,2023-11-30,19,Resolved
+CMP1291,Feedback on road quality improvement near New Colony,Road,Low,2023-11-11,13,In Progress
+CMP1355,Garbage collection delay in Bus Stand — slow service,Garbage,Medium,2023-07-23,6,Pending
+CMP1294,Minor damage to divider on Temple — replace requested,Road,Low,2023-08-19,12,Resolved
+CMP1396,Open manhole near Lake View park — dangerous for pedestrians,General,High,2024-04-25,3,Pending
+CMP1340,Broken garbage bin on Shivaji street — repair needed,Garbage,Medium,2023-11-28,10,Resolved
+CMP1112,Exposed wire near Lake View park — dangerous for children,Electricity,High,2024-04-04,3,Resolved
+CMP1179,Feedback on power supply improvement in Civil Lines,Electricity,Low,2024-01-23,30,Pending
+CMP1307,Severe damage from flooding spreading garbage on Gandhi street,Garbage,High,2023-09-17,1,In Progress
+CMP1432,Streetlight off near Green Park park — problem for residents,General,Medium,2023-04-06,9,Resolved
+CMP1487,Repaint public walls on School street — improvement request,General,Low,2023-06-01,24,Resolved
+CMP1481,Suggestion to upgrade public toilet near MK Nagar,General,Low,2023-12-27,30,Resolved
+CMP1422,Explosion heard near construction site in Civil Lines,General,High,2023-07-31,1,Pending
+CMP1233,Broken footpath near New Colony — maintenance required,Road,Medium,2023-04-08,6,Resolved
+CMP1311,Open manhole near garbage dump on Park street in Civil Lines,Garbage,High,2024-01-21,2,In Progress
+CMP1164,Electricity meter broken in Station Road — not working properly,Electricity,Medium,2024-02-08,6,In Progress
+CMP1136,Power cut in Bus Stand for 7 days — issue not resolved,Electricity,Medium,2023-01-15,6,Pending
+CMP1197,Information needed about electricity outage schedule for Old Town,Electricity,Low,2023-11-29,23,Resolved
+CMP1258,Road waterlogging in MK Nagar during rains — drainage issue,Road,Medium,2023-03-21,5,In Progress
+CMP1232,Pothole on Gandhi road in New Colony — repair needed,Road,Medium,2024-04-06,8,In Progress
+CMP1115,Short circuit in transformer near Green Park causing fire,Electricity,High,2024-04-09,1,Pending
+CMP1120,Exposed wire near Market Area park — dangerous for children,Electricity,High,2023-11-29,1,Resolved
+CMP1349,Waste piling up near New Colony school for 7 days — issue,Garbage,Medium,2023-11-24,6,Resolved
+CMP1224,Collapsed road on Patel near MK Nagar — dangerous for vehicles,Road,High,2023-11-14,1,In Progress
+CMP1402,Accident near Market Area due to fallen tree on Park road,General,High,2023-09-01,2,Resolved
+CMP1397,Toxic smell from construction site near Green Park — danger,General,High,2023-07-25,3,In Progress
+CMP1127,Explosion in transformer near Civil Lines — severe damage reported,Electricity,High,2024-03-01,3,In Progress
+CMP1285,Information needed about road widening project in Green Park,Road,Low,2023-11-05,16,Resolved
+CMP1411,Severe damage to public property near New Colony — emergency,General,High,2023-06-10,2,Resolved
+CMP1107,Short circuit in transformer near New Colony causing fire,Electricity,High,2023-03-19,1,Resolved
+CMP1370,Cleaning request for MK Nagar market area,Garbage,Low,2023-03-26,20,Resolved
+CMP1325,Explosion risk from gas buildup in garbage dump near Bus Stand,Garbage,High,2024-02-02,1,Pending
+CMP1133,Transformer issue in Old Town causing power outage — delay in repair,Electricity,Medium,2023-09-05,10,Pending
+CMP1452,Noise pollution from construction in Sector 12 — issue for 5 days,General,Medium,2023-01-02,10,In Progress
+CMP1044,Water meter not working in MK Nagar — maintenance required,Water,Medium,2023-06-23,9,Resolved
+CMP1460,Noise pollution from construction in Market Area — issue for 9 days,General,Medium,2024-02-26,7,Resolved
+CMP1065,Low pressure in water supply at Market Area since 10 days,Water,Medium,2023-12-01,10,In Progress
+CMP1283,Feedback on road quality improvement near Green Park,Road,Low,2023-09-29,14,In Progress
+CMP1085,Information needed about water supply schedule for New Colony,Water,Low,2023-03-01,27,Pending
+CMP1242,Road waterlogging in MK Nagar during rains — drainage issue,Road,Medium,2023-07-05,10,In Progress
+CMP1186,Inquiry about electricity bill for Station Road residents,Electricity,Low,2023-03-16,28,Pending
+CMP1383,Complaint about noise from garbage truck in Market Area at night,Garbage,Low,2023-05-04,21,Pending
+CMP1159,Power cut affecting Lake View residents — slow service from department,Electricity,Medium,2023-01-31,8,In Progress
+CMP1012,Dangerous water leakage from burst pipe near Green Park park,Water,High,2023-12-10,1,Pending
+CMP1035,Drainage issue near Station Road causing water stagnation,Water,Medium,2023-05-07,4,Resolved
+CMP1028,Dangerous water leakage from burst pipe near Green Park park,Water,High,2023-11-03,1,Pending
+CMP1170,Inquiry about electricity bill for New Colony residents,Electricity,Low,2023-02-16,11,Resolved
+CMP1142,Streetlight off near Old Town park — safety issue,Electricity,Medium,2023-05-05,9,Pending
+CMP1398,Explosion heard near construction site in Sector 12,General,High,2024-01-01,1,Pending
+CMP1342,Garbage truck not coming to Old Town — problem for 6 days,Garbage,Medium,2024-03-31,7,Pending
+CMP1221,Road flooding near Lake View causing dangerous conditions on Temple,Road,High,2024-02-09,1,Pending
+CMP1095,Cleaning request for water tank in Old Town,Water,Low,2023-02-17,21,Resolved
+CMP1051,Drainage issue near Old Town causing water stagnation,Water,Medium,2024-01-03,9,Pending
+CMP1240,Pothole on School road in Civil Lines — repair needed,Road,Medium,2023-03-31,4,Pending
+CMP1484,Request to install new bench in New Colony park,General,Low,2023-02-20,25,In Progress
+CMP1378,Cleaning request for Market Area market area,Garbage,Low,2023-05-06,26,In Progress
+CMP1178,Inquiry about electricity bill for Market Area residents,Electricity,Low,2023-07-31,25,Resolved
+CMP1041,Low pressure in water supply at Bus Stand since 4 days,Water,Medium,2023-08-31,10,Pending
+CMP1498,Encroachment on public land near Old Town — repair needed,General,Medium,2023-07-11,7,Pending
+CMP1421,Toxic smell from construction site near Bus Stand — danger,General,High,2023-12-09,1,In Progress
+CMP1206,Burst pipe under Shivaji road causing road collapse near Station Road,Road,High,2023-12-08,2,Resolved
+CMP1282,Inquiry about road repair schedule for MK Nagar,Road,Low,2023-04-24,21,Pending
+CMP1254,Road damage near MK Nagar — slow service from public works,Road,Medium,2024-01-14,9,Pending
+CMP1412,Open manhole near Station Road park — dangerous for pedestrians,General,High,2023-07-01,3,In Progress
+CMP1004,Dangerous water leakage from burst pipe near Market Area park,Water,High,2023-10-29,2,Pending
+CMP1256,Pothole on Station road in Market Area — repair needed,Road,Medium,2023-07-01,7,In Progress
+CMP1448,Streetlight off near New Colony park — problem for residents,General,Medium,2023-12-15,4,Resolved
+CMP1100,Sparking from electric pole on Park street in Market Area,Electricity,High,2023-05-08,3,Resolved
+CMP1226,Accident occurred due to pothole on Shivaji road in Station Road,Road,High,2023-03-13,1,Resolved
+CMP1429,Encroachment on public land near Bus Stand — repair needed,General,Medium,2023-05-26,6,Pending
+CMP1213,Road flooding near Old Town causing dangerous conditions on Patel,Road,High,2023-04-23,2,In Progress
+CMP1171,Feedback on power supply improvement in Bus Stand,Electricity,Low,2023-10-23,19,Resolved
+CMP1098,Inquiry about water bill for Bus Stand residents,Water,Low,2023-07-24,26,Resolved
+CMP1292,Request to install new footpath near Market Area park,Road,Low,2023-10-11,29,In Progress
+CMP1215,Emergency: collapsed road blocking Gandhi in Green Park,Road,High,2024-02-08,2,Pending
+CMP1061,Broken water pipeline on Park street needs repair,Water,Medium,2024-04-24,10,Resolved
+CMP1047,Water supply delay in Station Road — slow service from department,Water,Medium,2023-11-30,4,In Progress
+CMP1032,There is a burst pipe near Green Park causing flooding on Park street,Water,High,2023-05-16,1,In Progress
+CMP1267,Feedback on road quality improvement near New Colony,Road,Low,2024-03-28,13,Resolved
+CMP1327,Open manhole near garbage dump on Park street in Bus Stand,Garbage,High,2024-03-04,1,Pending
+CMP1200,Collapsed road on Patel near Old Town — dangerous for vehicles,Road,High,2024-05-15,2,Resolved
+CMP1446,Mosquito breeding in stagnant water in MK Nagar — slow service,General,Medium,2024-02-29,4,In Progress
+CMP1027,Severe damage to water pipeline near Old Town causing flooding,Water,High,2023-03-20,1,Pending
+CMP1424,Dangerous stray dogs attacking people in Green Park — emergency,General,High,2023-11-30,2,Resolved
+CMP1230,Burst pipe under Gandhi road causing road collapse near Lake View,Road,High,2023-07-28,3,Pending
+CMP1260,Road construction debris blocking Gandhi for 5 days — delay,Road,Medium,2023-04-26,8,Pending
+CMP1288,Request to repaint road markings on Nehru in New Colony,Road,Low,2023-08-29,13,Pending
+CMP1162,No electricity in Sector 12 since 8 days — repair needed,Electricity,Medium,2023-11-01,9,Pending
+CMP1425,Fire near public building in Old Town — emergency situation,General,High,2023-01-31,3,Resolved
+CMP1138,No electricity in New Colony since 10 days — repair needed,Electricity,Medium,2024-03-26,9,Pending
+CMP1062,No water supply to Sector 12 apartments — problem persists for 10 days,Water,Medium,2023-02-21,8,Resolved
+CMP1135,Power cut affecting MK Nagar residents — slow service from department,Electricity,Medium,2024-01-20,5,Pending
+CMP1128,Exposed wire near Civil Lines park — dangerous for children,Electricity,High,2023-11-04,3,Resolved
+CMP1476,Request to install new bench in Civil Lines park,General,Low,2024-03-09,25,Pending
+CMP1008,There is a burst pipe near Station Road causing flooding on Temple street,Water,High,2023-02-10,2,In Progress
+CMP1326,Toxic waste dumped near Civil Lines — emergency situation,Garbage,High,2023-05-03,1,Pending
+CMP1463,Repaint public walls on Patel street — improvement request,General,Low,2023-11-01,14,Resolved
+CMP1064,No water supply in MK Nagar for 6 days — issue not resolved,Water,Medium,2023-03-22,6,Pending
+CMP1300,Dangerous open garbage pit near Bus Stand school — accident risk,Garbage,High,2023-10-26,1,In Progress
+CMP1014,Open manhole near water line on Park street in Green Park,Water,High,2024-04-18,2,In Progress
+CMP1156,Electricity meter broken in MK Nagar — not working properly,Electricity,Medium,2024-01-27,8,Pending
+CMP1040,No water supply in Civil Lines for 3 days — issue not resolved,Water,Medium,2024-04-23,9,In Progress
+CMP1379,Feedback on garbage collection improvement in Lake View,Garbage,Low,2023-12-19,13,Resolved
+CMP1468,Request to install new bench in New Colony park,General,Low,2023-12-05,15,In Progress
+CMP1403,Severe damage to public property near New Colony — emergency,General,High,2023-10-26,2,Pending
+CMP1216,Collapsed road on School near Sector 12 — dangerous for vehicles,Road,High,2023-03-09,3,Resolved
+CMP1279,Cleaning request for Shivaji road in Lake View,Road,Low,2023-01-11,23,Pending
+CMP1434,Drainage issue near Green Park causing waterlogging — problem,General,Medium,2023-08-07,10,In Progress
+CMP1430,Mosquito breeding in stagnant water in Market Area — slow service,General,Medium,2024-03-11,5,In Progress
+CMP1337,Overflowing dustbins near Station Road market — maintenance required,Garbage,Medium,2023-03-11,10,Resolved
+CMP1236,Road construction debris blocking Gandhi for 9 days — delay,Road,Medium,2023-10-28,5,Resolved
+CMP1207,Emergency: collapsed road blocking Shivaji in Station Road,Road,High,2023-02-07,1,Pending
+CMP1212,Dangerous collapsed road section near Sector 12 — emergency repair needed,Road,High,2024-01-17,3,Pending
+CMP1295,Cleaning request for Gandhi road in New Colony,Road,Low,2023-01-21,16,Resolved
+CMP1457,Broken public toilet near Lake View — maintenance required,General,Medium,2023-12-01,5,Pending
+CMP1251,Streetlight off on Station road — problem for night commuters,Road,Medium,2023-08-01,7,In Progress
+CMP1488,Request for park improvement near Civil Lines,General,Low,2023-10-19,23,Resolved
+CMP1486,Minor damage to park bench near Sector 12 — replace requested,General,Low,2023-01-09,15,Pending
+CMP1303,Open manhole near garbage dump on Temple street in Old Town,Garbage,High,2024-02-10,3,Pending
+CMP1350,Garbage truck not coming to MK Nagar — problem for 6 days,Garbage,Medium,2024-02-15,8,In Progress
+CMP1269,Information needed about road widening project in Old Town,Road,Low,2023-11-07,26,Pending
+CMP1201,Open manhole on Park road in MK Nagar — accident risk,Road,High,2023-06-03,3,Resolved
+CMP1161,Streetlight off on Patel street for 3 days — problem,Electricity,Medium,2023-02-08,8,Resolved
+CMP1043,Drainage issue near Lake View causing water stagnation,Water,Medium,2024-01-09,10,Resolved
+CMP1217,Open manhole on Station road in Old Town — accident risk,Road,High,2023-04-13,1,Resolved
+CMP1401,Fire near public building in Bus Stand — emergency situation,General,High,2023-09-17,2,In Progress
+CMP1190,Minor damage to electric pole near Green Park — replace requested,Electricity,Low,2023-06-26,26,Pending
+CMP1309,Explosion risk from gas buildup in garbage dump near Lake View,Garbage,High,2024-03-01,1,In Progress
+CMP1259,Streetlight off on Patel road — problem for night commuters,Road,Medium,2024-03-08,6,In Progress
+CMP1105,Electric shock reported near Temple street in Old Town,Electricity,High,2023-05-03,3,Pending
+CMP1053,Broken water pipeline on Temple street needs repair,Water,Medium,2023-06-10,9,Resolved
+CMP1389,Information needed about garbage collection schedule for Civil Lines,Garbage,Low,2023-01-25,22,Resolved
+CMP1001,Sewage overflow on Temple street mixing with drinking water in MK Nagar,Water,High,2023-08-05,3,Resolved
+CMP1441,Broken public toilet near Old Town — maintenance required,General,Medium,2023-11-11,6,Resolved
+CMP1482,Inquiry about encroachment rules near Lake View,General,Low,2024-02-02,21,Pending
+CMP1049,Low pressure in water supply at Station Road since 7 days,Water,Medium,2023-03-26,4,Pending
+CMP1419,Severe damage to public property near Station Road — emergency,General,High,2023-04-14,1,In Progress
+CMP1080,Request for new water connection in Station Road,Water,Low,2023-04-25,18,Resolved
+CMP1205,Road flooding near Bus Stand causing dangerous conditions on Patel,Road,High,2023-03-15,3,Resolved
+CMP1034,Water leakage on Shivaji street — repair needed urgently,Water,Medium,2023-11-29,9,Pending
+CMP1263,Divider broken on Station road — issue reported 6 days ago,Road,Medium,2023-04-03,4,Resolved
+CMP1427,Severe damage to public property near Green Park — emergency,General,High,2024-03-04,1,Pending
+CMP1366,Minor damage to dustbin near Lake View — replace requested,Garbage,Low,2024-01-29,24,Pending
+CMP1091,Feedback on water quality improvement in Lake View,Water,Low,2023-06-04,29,Pending
+CMP1339,Garbage collection delay in Sector 12 — slow service,Garbage,Medium,2023-07-23,8,In Progress
+CMP1473,Suggestion to upgrade public toilet near Station Road,General,Low,2024-03-15,20,In Progress
+CMP1052,Water meter not working in Green Park — maintenance required,Water,Medium,2024-05-10,5,Resolved
+CMP1345,Overflowing dustbins near Lake View market — maintenance required,Garbage,Medium,2024-02-26,8,Resolved
+CMP1264,Request to repaint road markings on Market in Bus Stand,Road,Low,2024-01-15,15,In Progress
+CMP1241,Broken footpath near Sector 12 — maintenance required,Road,Medium,2023-02-28,8,In Progress
+CMP1013,Gas leakage smell detected near water pumping station in MK Nagar,Water,High,2024-01-09,3,Resolved
+CMP1315,Severe damage from flooding spreading garbage on School street,Garbage,High,2023-01-27,2,In Progress
+CMP1088,Request for new water connection in MK Nagar,Water,Low,2023-12-06,21,Resolved
+CMP1387,Feedback on garbage collection improvement in Station Road,Garbage,Low,2024-03-26,26,Pending
+CMP1273,Suggestion for speed breaker installation on Patel street,Road,Low,2024-01-28,17,Resolved
+CMP1166,Minor damage to electric pole near Green Park — replace requested,Electricity,Low,2023-01-31,13,Resolved
+CMP1328,Toxic smell from garbage dump near Bus Stand — emergency cleanup needed,Garbage,High,2023-09-21,3,In Progress
+CMP1492,Request to install new bench in Market Area park,General,Low,2024-01-27,12,Resolved
+CMP1134,Streetlight off near Lake View park — safety issue,Electricity,Medium,2024-03-12,6,Resolved
+CMP1306,Fire in garbage dump near Civil Lines park — emergency,Garbage,High,2023-04-26,1,Resolved
+CMP1480,Request for park improvement near Old Town,General,Low,2024-05-07,17,In Progress
+CMP1319,Open manhole near garbage dump on Station street in Station Road,Garbage,High,2023-01-28,2,Pending
+CMP1243,Streetlight off on Gandhi road — problem for night commuters,Road,Medium,2023-04-24,8,In Progress
+CMP1054,No water supply to Sector 12 apartments — problem persists for 8 days,Water,Medium,2024-04-15,8,In Progress
+CMP1363,Feedback on garbage collection improvement in Civil Lines,Garbage,Low,2023-05-02,15,Pending
+CMP1050,Water leakage on Market street — repair needed urgently,Water,Medium,2024-02-06,10,Pending
+CMP1456,Streetlight off near Lake View park — problem for residents,General,Medium,2024-03-21,7,Pending
+CMP1174,Minor damage to electric pole near Station Road — replace requested,Electricity,Low,2023-06-14,21,In Progress
+CMP1445,Encroachment on public land near MK Nagar — repair needed,General,Medium,2023-12-27,8,Pending
+CMP1189,Information needed about electricity outage schedule for Old Town,Electricity,Low,2023-12-04,29,Pending
+CMP1496,Dangerous water leakage from burst pipe near Market Area park,Water,High,2023-09-15,3,In Progress
+CMP1187,Feedback on power supply improvement in Civil Lines,Electricity,Low,2024-03-18,15,Resolved
+CMP1169,Suggestion to upgrade streetlights on Park street,Electricity,Low,2023-01-21,30,Pending
+CMP1058,Water leakage on School street — repair needed urgently,Water,Medium,2023-12-03,7,In Progress
+CMP1048,No water supply in Sector 12 for 4 days — issue not resolved,Water,Medium,2023-07-28,5,Pending
+CMP1344,Garbage not collected in Station Road for 9 days — problem,Garbage,Medium,2024-02-15,6,Resolved
+CMP1235,Streetlight off on Main road — problem for night commuters,Road,Medium,2023-03-06,5,In Progress
+CMP1252,Road construction debris blocking Station for 7 days — delay,Road,Medium,2023-12-07,6,Pending
+CMP1021,Gas leakage smell detected near water pumping station in Station Road,Water,High,2023-03-20,1,In Progress
+CMP1313,Sewage overflow mixing with garbage near Civil Lines — dangerous,Garbage,High,2023-08-25,2,Pending
+CMP1459,Stray dogs issue in Civil Lines — not working after complaint,General,Medium,2023-08-26,6,In Progress
+CMP1160,Power cut in MK Nagar for 4 days — issue not resolved,Electricity,Medium,2023-12-05,6,Resolved
+CMP1276,Request to install new footpath near Civil Lines park,Road,Low,2023-02-06,22,Pending
+CMP1443,Stray dogs issue in Bus Stand — not working after complaint,General,Medium,2023-10-09,9,Pending
+CMP1191,Repaint electric poles on Temple street — improvement request,Electricity,Low,2024-04-22,25,Pending
+CMP1385,Suggestion to upgrade garbage collection in Sector 12,Garbage,Low,2023-08-03,30,Resolved
+CMP1293,Information needed about road widening project in Sector 12,Road,Low,2023-06-14,17,In Progress
+CMP1413,Toxic smell from construction site near Old Town — danger,General,High,2024-05-05,1,Resolved
+CMP1343,Leakage from garbage bin near Station Road — maintenance required,Garbage,Medium,2023-09-12,5,In Progress
+CMP1257,Broken footpath near Lake View — maintenance required,Road,Medium,2023-06-09,8,Pending
+CMP1308,Dangerous open garbage pit near Market Area school — accident risk,Garbage,High,2023-03-09,3,In Progress
+CMP1149,Transformer issue in Old Town causing power outage — delay in repair,Electricity,Medium,2023-06-04,5,Resolved
+CMP1130,Live wire fallen on Gandhi road in New Colony — emergency,Electricity,High,2023-06-24,3,Resolved
+CMP1151,Power cut affecting Market Area residents — slow service from department,Electricity,Medium,2024-03-20,9,Pending
+CMP1359,Leakage from garbage bin near Station Road — maintenance required,Garbage,Medium,2024-03-12,5,Resolved
+CMP1099,Short circuit in transformer near Green Park causing fire,Electricity,High,2023-04-23,2,Resolved
+CMP1372,Request to install dustbin near MK Nagar park,Garbage,Low,2023-05-21,28,Resolved
+CMP1087,Cleaning request for water tank in Sector 12,Water,Low,2023-07-06,17,Pending
+CMP1458,Drainage issue near MK Nagar causing waterlogging — problem,General,Medium,2023-09-28,7,Resolved
+CMP1330,Drainage issue due to garbage blocking drain on Patel street,Garbage,Medium,2023-04-06,7,In Progress
+CMP1214,Burst pipe under School road causing road collapse near Civil Lines,Road,High,2024-01-22,3,In Progress
+CMP1466,Inquiry about encroachment rules near Green Park,General,Low,2024-02-22,18,In Progress
+CMP1121,Electric shock reported near Main street in Sector 12,Electricity,High,2024-03-05,1,Resolved
+CMP1499,Severe damage to public property near Old Town — emergency,General,High,2023-02-17,2,Pending
+CMP1020,Dangerous water leakage from burst pipe near Bus Stand park,Water,High,2023-03-12,1,In Progress
+CMP1188,Request to install new streetlight near Old Town park,Electricity,Low,2023-05-17,27,Resolved
+CMP1071,Cleaning request for water tank in Green Park,Water,Low,2023-10-10,25,In Progress
+CMP1106,Live wire fallen on Gandhi road in Station Road — emergency,Electricity,High,2023-05-20,1,Pending
+CMP1270,Minor damage to divider on Shivaji — replace requested,Road,Low,2023-02-28,27,Pending
+CMP1348,Broken garbage bin on Park street — repair needed,Garbage,Medium,2023-01-22,7,In Progress
+CMP1435,Stray dogs issue in New Colony — not working after complaint,General,Medium,2023-02-18,9,Resolved
+CMP1102,Fire from electrical panel near Bus Stand — emergency situation,Electricity,High,2024-02-22,3,In Progress

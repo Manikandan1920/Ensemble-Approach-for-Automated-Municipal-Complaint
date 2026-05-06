@@ -1,0 +1,501 @@
+complaint_id,complaint_text,category,priority,date,resolution_days,status
+CMP1000,No wa,Water,Medium,2023-12-13,11,In Progress
+CMP1001,Noise,General,High,2023-04-30,2,In Progress
+CMP1002,Stray,General,Low,2023-08-18,23,In Progress
+CMP1003,Large,Road,Low,2024-05-05,27,Pending
+CMP1004,Water,Water,Low,2024-02-18,18,Resolved
+CMP1005,Overf,Garbage,Low,2023-11-13,18,Pending
+CMP1006,Illeg,General,Low,2024-03-13,27,Resolved
+CMP1007,Water,Water,Medium,2023-04-18,11,In Progress
+CMP1008,Road ,Road,Medium,2023-07-14,8,Pending
+CMP1009,Illeg,General,Medium,2023-07-25,11,Pending
+CMP1010,Low w,Water,Low,2024-04-13,17,In Progress
+CMP1011,Illeg,Garbage,Low,2023-08-08,17,In Progress
+CMP1012,Garba,Garbage,High,2024-03-16,3,Resolved
+CMP1013,Elect,Electricity,Low,2023-08-28,10,In Progress
+CMP1014,Large,Road,Low,2023-08-11,11,Resolved
+CMP1015,Garba,Garbage,Medium,2023-06-02,8,In Progress
+CMP1016,Illeg,General,Medium,2023-09-08,7,Resolved
+CMP1017,Sewag,Water,Medium,2024-04-29,10,Resolved
+CMP1018,No wa,Water,Medium,2024-04-29,7,In Progress
+CMP1019,Trans,Electricity,Medium,2024-01-22,6,In Progress
+CMP1020,Trans,Electricity,Low,2023-04-26,27,Resolved
+CMP1021,Large,Road,Low,2023-11-20,18,Resolved
+CMP1022,Stree,Electricity,Medium,2023-09-06,10,Resolved
+CMP1023,Encro,General,Medium,2024-02-18,6,Pending
+CMP1024,Stree,Electricity,Low,2024-03-18,17,In Progress
+CMP1025,Water,Water,Medium,2023-04-08,10,In Progress
+CMP1026,Illeg,Garbage,Low,2024-04-17,14,Resolved
+CMP1027,Overf,Garbage,Medium,2024-03-10,10,Resolved
+CMP1028,Elect,Electricity,Low,2023-03-26,16,Pending
+CMP1029,Water,Water,Low,2024-01-10,18,In Progress
+CMP1030,Illeg,Garbage,Medium,2023-10-05,8,Resolved
+CMP1031,Large,Road,Low,2023-02-11,29,Resolved
+CMP1032,Water,Water,Medium,2023-01-21,9,In Progress
+CMP1033,Water,Water,Low,2023-04-15,14,In Progress
+CMP1034,Road ,Road,Low,2024-04-20,24,Resolved
+CMP1035,No wa,Water,Medium,2023-09-17,6,Pending
+CMP1036,Expos,Electricity,Low,2024-03-02,21,In Progress
+CMP1037,Large,Road,Medium,2024-03-31,5,Resolved
+CMP1038,Encro,General,Medium,2023-04-15,6,In Progress
+CMP1039,Divid,Road,Low,2023-01-23,20,Resolved
+CMP1040,No st,Road,Low,2023-02-27,23,Resolved
+CMP1041,Frequ,Electricity,Medium,2023-01-22,10,Pending
+CMP1042,Large,Road,Medium,2023-10-14,9,Pending
+CMP1043,Encro,General,Low,2024-04-18,18,Pending
+CMP1044,Garba,Garbage,Low,2024-03-15,12,Pending
+CMP1045,Power,Electricity,Medium,2023-12-04,8,Resolved
+CMP1046,Garba,Garbage,Low,2023-07-24,17,In Progress
+CMP1047,Publi,General,Medium,2023-05-16,12,Resolved
+CMP1048,Water,Water,Medium,2023-10-23,10,Resolved
+CMP1049,Large,Road,Medium,2023-02-05,5,In Progress
+CMP1050,Speed,Road,Low,2023-06-17,21,Pending
+CMP1051,No st,Road,Medium,2023-06-04,9,Pending
+CMP1052,Stray,General,Low,2023-10-24,16,In Progress
+CMP1053,Divid,Road,Low,2024-05-06,23,In Progress
+CMP1054,Stree,Electricity,High,2023-12-11,4,Pending
+CMP1055,Power,Electricity,Medium,2023-11-09,12,Resolved
+CMP1056,Waste,Garbage,Low,2023-03-17,15,In Progress
+CMP1057,Water,Water,High,2024-04-14,2,Resolved
+CMP1058,Illeg,Garbage,Low,2024-04-01,21,Pending
+CMP1059,Mosqu,General,Low,2024-01-20,24,Resolved
+CMP1060,Divid,Road,Medium,2023-05-01,8,Pending
+CMP1061,Speed,Road,Medium,2023-12-22,9,Resolved
+CMP1062,Stree,Electricity,Low,2023-04-16,14,Pending
+CMP1063,Garba,Garbage,Medium,2023-06-02,7,Pending
+CMP1064,Garba,Garbage,Low,2023-07-19,24,Pending
+CMP1065,Illeg,Garbage,Medium,2023-10-31,13,In Progress
+CMP1066,Water,Water,Medium,2023-06-17,9,Resolved
+CMP1067,Garba,Garbage,Low,2023-02-11,25,Pending
+CMP1068,No wa,Water,Medium,2024-05-01,10,Resolved
+CMP1069,Frequ,Electricity,Medium,2023-02-28,8,In Progress
+CMP1070,No el,Electricity,Medium,2023-03-25,10,Pending
+CMP1071,No wa,Water,Low,2023-04-12,27,Resolved
+CMP1072,Illeg,General,Medium,2023-10-17,9,Resolved
+CMP1073,Road ,Road,Medium,2024-02-26,13,Pending
+CMP1074,Water,Water,Low,2023-09-25,10,In Progress
+CMP1075,Divid,Road,Low,2023-05-06,24,Resolved
+CMP1076,Divid,Road,Low,2023-09-11,20,Pending
+CMP1077,No el,Electricity,Low,2023-11-02,18,In Progress
+CMP1078,Large,Road,Medium,2023-09-08,10,In Progress
+CMP1079,No el,Electricity,Medium,2023-07-27,5,In Progress
+CMP1080,Trans,Electricity,Low,2024-01-17,18,In Progress
+CMP1081,Speed,Road,Low,2024-01-05,21,Resolved
+CMP1082,Road ,Road,Medium,2023-05-22,13,In Progress
+CMP1083,Tree ,General,Medium,2023-06-04,8,Resolved
+CMP1084,Encro,General,Low,2023-03-06,15,In Progress
+CMP1085,Overf,Garbage,Low,2023-06-24,17,Resolved
+CMP1086,Water,Water,Low,2023-10-23,24,In Progress
+CMP1087,Dirty,Water,High,2023-03-02,3,In Progress
+CMP1088,Garba,Garbage,Low,2023-10-29,17,Pending
+CMP1089,Large,Road,Medium,2023-02-11,11,Resolved
+CMP1090,Elect,Electricity,Medium,2023-12-19,10,In Progress
+CMP1091,No ga,Garbage,Low,2023-08-21,24,Resolved
+CMP1092,Trans,Electricity,Medium,2023-11-28,8,Resolved
+CMP1093,No st,Road,Low,2024-02-27,18,In Progress
+CMP1094,Divid,Road,Low,2023-09-14,18,In Progress
+CMP1095,Stray,Garbage,Low,2024-01-12,12,Pending
+CMP1096,Tree ,General,Medium,2023-12-11,10,Pending
+CMP1097,Stray,General,Low,2024-04-14,21,Pending
+CMP1098,Elect,Electricity,Low,2023-06-14,20,In Progress
+CMP1099,Dirty,Water,Low,2024-04-28,18,Pending
+CMP1100,Stray,General,Low,2023-03-01,12,Pending
+CMP1101,Stray,General,Low,2023-07-05,17,In Progress
+CMP1102,Stray,Garbage,Low,2024-04-19,18,Pending
+CMP1103,Stray,Garbage,Low,2023-12-30,15,Resolved
+CMP1104,Large,Road,Medium,2024-04-12,9,Resolved
+CMP1105,Overf,Garbage,Low,2023-09-05,22,Pending
+CMP1106,No el,Electricity,Medium,2023-09-18,14,In Progress
+CMP1107,Stree,Electricity,Low,2023-05-25,20,In Progress
+CMP1108,Divid,Road,Low,2023-10-10,21,In Progress
+CMP1109,Stray,Garbage,Low,2023-04-30,19,Pending
+CMP1110,Sewag,Water,Medium,2023-01-19,5,Resolved
+CMP1111,Publi,General,High,2023-07-29,2,In Progress
+CMP1112,Stree,Electricity,Low,2024-03-12,20,Pending
+CMP1113,Mosqu,General,Medium,2023-05-01,15,In Progress
+CMP1114,Road ,Road,Medium,2023-12-22,9,Pending
+CMP1115,No wa,Water,Low,2023-03-16,21,Resolved
+CMP1116,Mosqu,General,Medium,2023-11-14,9,In Progress
+CMP1117,No el,Electricity,Low,2023-08-24,14,Pending
+CMP1118,No wa,Water,Medium,2023-06-26,12,In Progress
+CMP1119,Road ,Road,Medium,2024-03-12,11,Pending
+CMP1120,Low w,Water,Low,2023-06-01,23,Resolved
+CMP1121,No ga,Garbage,Low,2024-04-07,15,Pending
+CMP1122,Expos,Electricity,Low,2024-01-05,27,In Progress
+CMP1123,Stree,Electricity,Medium,2024-01-10,6,Resolved
+CMP1124,Water,Water,Medium,2023-10-04,11,Pending
+CMP1125,Tree ,General,Low,2023-06-23,30,Resolved
+CMP1126,Overf,Garbage,Medium,2023-01-08,7,Pending
+CMP1127,Noise,General,Low,2024-02-26,17,In Progress
+CMP1128,Road ,Road,Low,2023-04-24,20,In Progress
+CMP1129,No wa,Water,High,2023-06-05,2,Pending
+CMP1130,Water,Water,Low,2023-12-10,12,In Progress
+CMP1131,Mosqu,General,Medium,2023-11-12,10,Pending
+CMP1132,Large,Road,Low,2024-03-13,14,Pending
+CMP1133,Sewag,Water,Low,2024-05-10,22,Resolved
+CMP1134,Overf,Garbage,Medium,2023-05-05,7,Resolved
+CMP1135,Illeg,General,Medium,2023-04-30,13,Pending
+CMP1136,Frequ,Electricity,Low,2023-02-26,16,In Progress
+CMP1137,Dirty,Water,Low,2023-01-09,18,Resolved
+CMP1138,Large,Road,Medium,2023-09-01,12,Pending
+CMP1139,Road ,Road,Medium,2024-04-10,6,In Progress
+CMP1140,Tree ,General,Low,2023-08-07,21,In Progress
+CMP1141,No wa,Water,Low,2023-02-03,26,Resolved
+CMP1142,Speed,Road,Low,2023-11-06,11,Pending
+CMP1143,Water,Water,Low,2023-07-31,20,Pending
+CMP1144,Waste,Garbage,Low,2023-05-11,21,Pending
+CMP1145,No el,Electricity,Medium,2024-01-17,11,In Progress
+CMP1146,No st,Road,Low,2023-07-30,13,Pending
+CMP1147,Garba,Garbage,Low,2023-09-17,13,Resolved
+CMP1148,No el,Electricity,Low,2023-05-23,22,In Progress
+CMP1149,Elect,Electricity,Medium,2023-12-03,10,In Progress
+CMP1150,Large,Road,Low,2023-04-03,21,Resolved
+CMP1151,Mosqu,General,Medium,2023-04-21,10,Pending
+CMP1152,Stray,Garbage,Low,2023-06-16,16,In Progress
+CMP1153,Noise,General,Low,2023-01-26,21,In Progress
+CMP1154,Water,Water,Low,2023-04-21,21,In Progress
+CMP1155,Sewag,Water,Low,2023-06-07,16,Resolved
+CMP1156,Elect,Electricity,Medium,2023-04-19,14,Resolved
+CMP1157,Footp,Road,Low,2023-03-31,22,Resolved
+CMP1158,Garba,Garbage,Medium,2024-01-15,7,Resolved
+CMP1159,Garba,Garbage,Low,2023-12-30,23,In Progress
+CMP1160,No ga,Garbage,Low,2024-04-30,15,In Progress
+CMP1161,Garba,Garbage,Medium,2023-07-25,11,In Progress
+CMP1162,Water,Water,Low,2023-02-09,25,In Progress
+CMP1163,Low w,Water,Medium,2023-05-12,7,Resolved
+CMP1164,Elect,Electricity,Low,2024-01-25,24,In Progress
+CMP1165,Garba,Garbage,Medium,2023-11-20,11,Pending
+CMP1166,Large,Road,Low,2023-01-20,24,Resolved
+CMP1167,Footp,Road,Low,2023-10-11,29,In Progress
+CMP1168,No wa,Water,Low,2024-05-05,18,Resolved
+CMP1169,Overf,Garbage,Low,2023-08-13,16,Pending
+CMP1170,Encro,General,Low,2023-06-23,15,In Progress
+CMP1171,Stray,General,Low,2023-07-17,15,Pending
+CMP1172,No st,Road,Medium,2023-06-08,9,In Progress
+CMP1173,Illeg,Garbage,Low,2023-06-18,21,Resolved
+CMP1174,Noise,General,Medium,2023-04-03,10,Resolved
+CMP1175,Divid,Road,High,2023-09-17,3,In Progress
+CMP1176,Stray,General,Low,2023-03-20,20,Resolved
+CMP1177,Elect,Electricity,Low,2023-05-02,27,Pending
+CMP1178,Tree ,General,Medium,2024-02-19,9,Pending
+CMP1179,Expos,Electricity,Low,2023-09-15,30,In Progress
+CMP1180,Illeg,Garbage,Medium,2024-03-23,11,Pending
+CMP1181,Noise,General,High,2023-05-20,2,Pending
+CMP1182,Encro,General,Low,2024-04-21,14,Resolved
+CMP1183,Garba,Garbage,Medium,2023-02-11,11,Pending
+CMP1184,Frequ,Electricity,Medium,2023-05-27,9,Pending
+CMP1185,No el,Electricity,High,2024-03-03,3,Resolved
+CMP1186,Mosqu,General,Low,2023-05-03,22,Pending
+CMP1187,Unaut,General,Medium,2023-10-22,9,Resolved
+CMP1188,Trans,Electricity,Low,2023-08-02,15,Resolved
+CMP1189,Sewag,Water,Medium,2023-08-29,6,Resolved
+CMP1190,Garba,Garbage,Medium,2024-01-11,8,In Progress
+CMP1191,Sewag,Water,Low,2023-03-31,24,In Progress
+CMP1192,Stray,Garbage,Low,2024-04-28,21,Pending
+CMP1193,Water,Water,Medium,2023-06-08,6,In Progress
+CMP1194,Stray,Garbage,Low,2024-03-17,20,Resolved
+CMP1195,Footp,Road,Low,2024-04-03,21,Pending
+CMP1196,No st,Road,Low,2024-01-08,15,Pending
+CMP1197,Water,Water,Low,2023-02-10,20,Pending
+CMP1198,Footp,Road,Medium,2023-06-29,10,Pending
+CMP1199,Sewag,Water,Low,2023-07-27,14,Pending
+CMP1200,Encro,General,High,2023-05-01,3,In Progress
+CMP1201,Speed,Road,Medium,2024-04-30,11,Pending
+CMP1202,Divid,Road,Low,2023-11-29,25,Pending
+CMP1203,Stree,Electricity,Low,2023-03-02,25,Pending
+CMP1204,Divid,Road,Low,2023-03-11,13,Resolved
+CMP1205,Illeg,Garbage,Low,2023-10-09,15,In Progress
+CMP1206,Footp,Road,Medium,2023-04-13,11,Resolved
+CMP1207,No el,Electricity,Low,2023-10-10,22,Resolved
+CMP1208,Noise,General,Low,2024-01-04,22,Pending
+CMP1209,Mosqu,General,Medium,2023-11-25,15,Resolved
+CMP1210,Stray,Garbage,Low,2024-02-04,22,In Progress
+CMP1211,Encro,General,Medium,2023-09-23,12,Resolved
+CMP1212,No st,Road,Low,2023-09-23,24,Pending
+CMP1213,Water,Water,Medium,2023-11-11,11,In Progress
+CMP1214,Dirty,Water,Low,2023-11-16,18,In Progress
+CMP1215,Publi,General,Low,2024-01-30,23,In Progress
+CMP1216,Road ,Road,Medium,2023-11-18,8,In Progress
+CMP1217,Footp,Road,Low,2023-12-19,18,Resolved
+CMP1218,No el,Electricity,Medium,2023-03-15,8,Pending
+CMP1219,Speed,Road,Medium,2023-08-27,10,Resolved
+CMP1220,Divid,Road,Medium,2023-07-16,15,In Progress
+CMP1221,Garba,Garbage,Low,2023-03-23,10,Pending
+CMP1222,Unaut,General,Medium,2023-09-16,11,Pending
+CMP1223,Power,Electricity,Medium,2023-11-02,5,In Progress
+CMP1224,No ga,Garbage,Low,2023-05-16,17,In Progress
+CMP1225,Road ,Road,Medium,2023-04-10,12,Pending
+CMP1226,Tree ,General,Low,2023-05-24,20,In Progress
+CMP1227,Noise,General,Low,2023-06-23,14,In Progress
+CMP1228,No st,Road,Low,2023-01-24,16,Resolved
+CMP1229,Expos,Electricity,Medium,2023-09-21,11,Resolved
+CMP1230,Speed,Road,Low,2023-09-17,16,In Progress
+CMP1231,Unaut,General,Medium,2023-12-11,10,Resolved
+CMP1232,No ga,Garbage,Low,2024-02-05,20,In Progress
+CMP1233,Illeg,General,Medium,2024-01-05,8,In Progress
+CMP1234,Illeg,Garbage,Medium,2023-08-14,15,Pending
+CMP1235,Illeg,Garbage,Low,2024-01-12,23,In Progress
+CMP1236,Dirty,Water,Low,2023-12-06,10,Pending
+CMP1237,Mosqu,General,Low,2023-12-13,20,In Progress
+CMP1238,Divid,Road,Low,2024-05-13,16,Pending
+CMP1239,Road ,Road,Low,2024-04-23,24,In Progress
+CMP1240,Footp,Road,Low,2023-07-22,16,Pending
+CMP1241,Trans,Electricity,Low,2023-12-02,19,Pending
+CMP1242,Garba,Garbage,Low,2023-11-12,22,In Progress
+CMP1243,Illeg,General,Medium,2023-01-27,12,Resolved
+CMP1244,Garba,Garbage,Medium,2024-05-15,6,Resolved
+CMP1245,Stray,Garbage,Low,2023-11-27,18,Resolved
+CMP1246,Low w,Water,Low,2023-04-01,17,Resolved
+CMP1247,Stray,Garbage,Low,2023-11-05,16,Resolved
+CMP1248,Footp,Road,Low,2023-03-10,28,In Progress
+CMP1249,No ga,Garbage,Medium,2023-11-28,11,Pending
+CMP1250,Frequ,Electricity,Medium,2024-03-14,6,In Progress
+CMP1251,Waste,Garbage,Low,2023-04-05,24,Resolved
+CMP1252,Garba,Garbage,Low,2024-01-21,30,Pending
+CMP1253,Footp,Road,Low,2023-12-21,25,Resolved
+CMP1254,Water,Water,Low,2024-04-17,12,In Progress
+CMP1255,Road ,Road,Medium,2023-03-10,8,Pending
+CMP1256,No el,Electricity,Low,2024-02-15,26,In Progress
+CMP1257,Power,Electricity,Low,2023-07-05,16,Resolved
+CMP1258,Noise,General,Low,2023-10-02,22,Resolved
+CMP1259,Expos,Electricity,Medium,2023-09-08,11,Resolved
+CMP1260,Unaut,General,Low,2023-01-30,15,In Progress
+CMP1261,No ga,Garbage,Medium,2023-10-24,9,Resolved
+CMP1262,Water,Water,Medium,2023-02-05,5,Pending
+CMP1263,Water,Water,Low,2024-04-01,14,Pending
+CMP1264,Waste,Garbage,Medium,2023-06-28,9,Resolved
+CMP1265,Elect,Electricity,Medium,2024-05-15,6,Pending
+CMP1266,Waste,Garbage,Medium,2023-03-21,14,Pending
+CMP1267,Stree,Electricity,Medium,2023-02-04,6,Resolved
+CMP1268,Stray,General,Low,2023-01-23,17,Pending
+CMP1269,Garba,Garbage,Medium,2023-05-29,10,Resolved
+CMP1270,Publi,General,Medium,2023-03-15,13,In Progress
+CMP1271,Illeg,General,Medium,2023-10-30,6,In Progress
+CMP1272,Elect,Electricity,Low,2023-12-10,25,Pending
+CMP1273,Publi,General,Low,2024-01-22,20,In Progress
+CMP1274,Garba,Garbage,Low,2023-10-15,15,Pending
+CMP1275,Illeg,Garbage,Medium,2023-02-10,11,Pending
+CMP1276,Road ,Road,Low,2023-11-06,20,In Progress
+CMP1277,Water,Water,Medium,2024-03-21,8,Pending
+CMP1278,Large,Road,Low,2023-12-23,20,In Progress
+CMP1279,Elect,Electricity,Low,2023-10-01,18,In Progress
+CMP1280,Footp,Road,Low,2024-02-16,20,In Progress
+CMP1281,Garba,Garbage,High,2024-01-15,3,Resolved
+CMP1282,Water,Water,Low,2023-04-11,27,Pending
+CMP1283,Elect,Electricity,Low,2024-02-25,13,Pending
+CMP1284,Stray,Garbage,Low,2023-10-07,30,Pending
+CMP1285,Frequ,Electricity,Medium,2023-07-31,5,Resolved
+CMP1286,Stree,Electricity,Low,2023-11-13,19,In Progress
+CMP1287,Unaut,General,Low,2024-01-05,22,Pending
+CMP1288,Tree ,General,Medium,2023-02-19,10,In Progress
+CMP1289,Power,Electricity,Low,2023-05-17,16,Pending
+CMP1290,Sewag,Water,Medium,2023-04-26,9,Pending
+CMP1291,No wa,Water,Low,2023-01-29,17,In Progress
+CMP1292,Dirty,Water,Low,2023-06-19,17,In Progress
+CMP1293,No wa,Water,Low,2024-04-18,24,Resolved
+CMP1294,Large,Road,Medium,2024-01-21,10,In Progress
+CMP1295,Overf,Garbage,Medium,2024-03-10,8,Pending
+CMP1296,Publi,General,Medium,2023-04-29,12,Resolved
+CMP1297,Road ,Road,Low,2023-07-02,21,In Progress
+CMP1298,Waste,Garbage,Medium,2023-06-01,12,Resolved
+CMP1299,Water,Water,Medium,2023-06-12,11,Pending
+CMP1300,Water,Water,Low,2023-02-22,15,Resolved
+CMP1301,Dirty,Water,Low,2023-07-28,17,Resolved
+CMP1302,Water,Water,Low,2023-01-07,23,Pending
+CMP1303,Waste,Garbage,Medium,2023-03-28,11,Resolved
+CMP1304,Footp,Road,Medium,2023-05-22,9,Pending
+CMP1305,Divid,Road,Medium,2023-09-11,10,In Progress
+CMP1306,Illeg,General,Medium,2023-06-20,13,In Progress
+CMP1307,Garba,Garbage,Medium,2023-11-05,8,In Progress
+CMP1308,No el,Electricity,Low,2023-12-22,22,In Progress
+CMP1309,Garba,Garbage,Low,2024-04-22,18,In Progress
+CMP1310,Elect,Electricity,Medium,2023-05-30,9,In Progress
+CMP1311,Water,Water,Medium,2023-03-20,12,In Progress
+CMP1312,Waste,Garbage,Low,2023-10-01,24,In Progress
+CMP1313,Garba,Garbage,Medium,2023-05-08,12,In Progress
+CMP1314,No st,Road,Low,2023-06-19,26,Pending
+CMP1315,No wa,Water,Medium,2023-07-20,10,Pending
+CMP1316,Encro,General,Medium,2024-04-16,11,Resolved
+CMP1317,Dirty,Water,Low,2023-04-16,18,In Progress
+CMP1318,Garba,Garbage,Low,2023-06-03,21,Resolved
+CMP1319,No wa,Water,Medium,2023-10-10,9,Resolved
+CMP1320,Road ,Road,Medium,2023-12-03,10,Pending
+CMP1321,Garba,Garbage,Low,2023-12-27,22,Resolved
+CMP1322,Trans,Electricity,Medium,2023-04-11,7,Pending
+CMP1323,Water,Water,Low,2023-10-28,30,Resolved
+CMP1324,Speed,Road,Low,2023-10-30,14,Resolved
+CMP1325,Expos,Electricity,Medium,2023-12-22,6,Resolved
+CMP1326,Mosqu,General,Low,2023-09-07,25,In Progress
+CMP1327,Encro,General,Low,2023-06-11,23,Pending
+CMP1328,Stray,General,Low,2024-02-22,23,Pending
+CMP1329,Unaut,General,Low,2023-02-12,23,In Progress
+CMP1330,Low w,Water,Medium,2023-03-28,9,Pending
+CMP1331,Unaut,General,Medium,2023-10-06,7,Pending
+CMP1332,Stray,General,Low,2023-02-22,20,In Progress
+CMP1333,Trans,Electricity,Low,2023-02-14,16,Pending
+CMP1334,Low w,Water,Low,2023-03-13,24,Resolved
+CMP1335,Frequ,Electricity,Low,2023-03-28,19,Pending
+CMP1336,Footp,Road,Medium,2024-01-20,7,Pending
+CMP1337,Water,Water,Medium,2024-02-29,9,Resolved
+CMP1338,Stray,Garbage,Low,2023-07-12,22,Pending
+CMP1339,Water,Water,Low,2023-09-07,17,Pending
+CMP1340,Stray,General,Low,2024-02-12,15,In Progress
+CMP1341,Garba,Garbage,Low,2023-05-26,21,Pending
+CMP1342,Encro,General,Low,2024-02-06,21,Pending
+CMP1343,Water,Water,Medium,2023-08-08,8,Resolved
+CMP1344,Trans,Electricity,Low,2023-07-10,17,In Progress
+CMP1345,Frequ,Electricity,Low,2023-12-27,21,Resolved
+CMP1346,Low w,Water,Medium,2023-08-16,6,Resolved
+CMP1347,Sewag,Water,Medium,2023-02-15,6,In Progress
+CMP1348,Water,Water,Medium,2024-02-21,8,Resolved
+CMP1349,Stree,Electricity,Medium,2024-01-05,9,Resolved
+CMP1350,Elect,Electricity,Medium,2023-03-13,10,Resolved
+CMP1351,Mosqu,General,Medium,2023-11-27,13,Resolved
+CMP1352,Trans,Electricity,Medium,2023-06-01,12,In Progress
+CMP1353,Low w,Water,Medium,2023-11-01,9,Resolved
+CMP1354,Stray,General,Low,2024-03-05,19,In Progress
+CMP1355,Garba,Garbage,High,2023-01-08,1,Pending
+CMP1356,Frequ,Electricity,Low,2023-09-14,19,Pending
+CMP1357,Waste,Garbage,Medium,2023-06-08,9,Resolved
+CMP1358,Illeg,General,Low,2024-01-26,21,In Progress
+CMP1359,Water,Water,Medium,2023-03-01,7,Pending
+CMP1360,Stray,General,High,2023-12-26,3,Resolved
+CMP1361,No el,Electricity,Low,2023-03-06,27,In Progress
+CMP1362,Road ,Road,Low,2023-05-15,19,In Progress
+CMP1363,Noise,General,Low,2023-09-13,22,In Progress
+CMP1364,Expos,Electricity,Medium,2023-09-18,11,Resolved
+CMP1365,No wa,Water,Low,2023-03-18,17,Resolved
+CMP1366,Water,Water,Low,2023-06-13,21,Pending
+CMP1367,Sewag,Water,Medium,2023-09-22,10,Resolved
+CMP1368,Overf,Garbage,Medium,2023-01-05,10,Pending
+CMP1369,Trans,Electricity,Medium,2023-10-30,8,Pending
+CMP1370,Power,Electricity,Medium,2023-06-27,10,In Progress
+CMP1371,Sewag,Water,Medium,2023-05-02,11,Pending
+CMP1372,Garba,Garbage,Medium,2024-04-04,13,In Progress
+CMP1373,Garba,Garbage,Medium,2023-11-23,12,Pending
+CMP1374,No wa,Water,Low,2023-06-11,30,Pending
+CMP1375,Speed,Road,Medium,2023-03-11,8,In Progress
+CMP1376,Dirty,Water,Low,2023-07-28,24,Resolved
+CMP1377,Publi,General,Low,2023-03-03,20,Resolved
+CMP1378,Trans,Electricity,Low,2023-12-31,30,Resolved
+CMP1379,Road ,Road,Low,2023-03-31,15,Resolved
+CMP1380,Stray,Garbage,High,2024-02-16,2,Resolved
+CMP1381,No wa,Water,Medium,2023-07-10,8,In Progress
+CMP1382,Water,Water,Medium,2023-08-16,5,Resolved
+CMP1383,Sewag,Water,Medium,2023-10-21,8,Pending
+CMP1384,Stray,Garbage,Low,2023-04-20,16,Resolved
+CMP1385,Footp,Road,Medium,2023-09-13,10,Pending
+CMP1386,Unaut,General,Low,2023-04-13,21,In Progress
+CMP1387,Illeg,General,Low,2024-02-05,29,Pending
+CMP1388,Speed,Road,Medium,2023-04-23,12,Resolved
+CMP1389,Large,Road,Medium,2023-02-21,8,Resolved
+CMP1390,Trans,Electricity,Low,2024-03-05,15,Resolved
+CMP1391,Power,Electricity,Medium,2023-06-30,11,In Progress
+CMP1392,Encro,General,Low,2023-01-20,13,Resolved
+CMP1393,Low w,Water,Low,2023-04-14,29,Resolved
+CMP1394,No st,Road,Medium,2024-04-14,12,Resolved
+CMP1395,Sewag,Water,Medium,2023-06-15,8,Resolved
+CMP1396,Elect,Electricity,Low,2023-10-29,11,Resolved
+CMP1397,No ga,Garbage,Medium,2024-04-30,13,In Progress
+CMP1398,Garba,Garbage,Medium,2023-02-23,9,Pending
+CMP1399,Expos,Electricity,Low,2024-03-29,26,Resolved
+CMP1400,Divid,Road,Medium,2023-06-29,6,Pending
+CMP1401,No wa,Water,Low,2024-03-28,17,Pending
+CMP1402,Waste,Garbage,Medium,2024-02-08,10,In Progress
+CMP1403,Elect,Electricity,Medium,2024-05-02,10,Resolved
+CMP1404,Sewag,Water,Medium,2024-04-04,8,Resolved
+CMP1405,Divid,Road,Low,2023-02-21,23,Pending
+CMP1406,Power,Electricity,Low,2023-06-02,14,Resolved
+CMP1407,No wa,Water,Low,2023-07-04,19,Resolved
+CMP1408,Overf,Garbage,High,2023-03-29,3,In Progress
+CMP1409,Road ,Road,Low,2024-04-03,22,In Progress
+CMP1410,Road ,Road,Low,2023-07-09,23,Resolved
+CMP1411,Garba,Garbage,Low,2023-05-18,14,In Progress
+CMP1412,Dirty,Water,Low,2023-07-31,12,In Progress
+CMP1413,Frequ,Electricity,Low,2023-05-01,26,Pending
+CMP1414,Road ,Road,Medium,2024-01-23,10,Pending
+CMP1415,Elect,Electricity,Medium,2023-12-16,8,Pending
+CMP1416,Elect,Electricity,Low,2023-07-23,27,In Progress
+CMP1417,Footp,Road,Low,2023-03-18,20,Resolved
+CMP1418,Noise,General,Low,2024-03-20,25,In Progress
+CMP1419,Road ,Road,Medium,2023-07-26,10,Resolved
+CMP1420,Mosqu,General,Medium,2024-04-16,15,Pending
+CMP1421,Large,Road,Low,2024-03-15,28,In Progress
+CMP1422,Low w,Water,Low,2023-08-02,18,In Progress
+CMP1423,Low w,Water,Low,2024-03-20,24,Pending
+CMP1424,Dirty,Water,Low,2024-02-04,23,In Progress
+CMP1425,Stray,General,Low,2023-05-08,26,Resolved
+CMP1426,Garba,Garbage,Low,2023-09-16,15,Pending
+CMP1427,No wa,Water,Low,2024-03-21,23,Pending
+CMP1428,Publi,General,Medium,2023-07-17,12,Resolved
+CMP1429,Power,Electricity,Low,2023-09-20,11,Resolved
+CMP1430,No wa,Water,Medium,2023-11-08,7,Pending
+CMP1431,Road ,Road,Low,2023-06-04,10,In Progress
+CMP1432,Mosqu,General,Low,2023-11-01,18,In Progress
+CMP1433,Footp,Road,Low,2023-11-24,23,Pending
+CMP1434,Footp,Road,Medium,2024-02-17,13,In Progress
+CMP1435,Garba,Garbage,Low,2023-08-03,20,Pending
+CMP1436,Garba,Garbage,Low,2023-04-24,28,In Progress
+CMP1437,Unaut,General,Medium,2024-03-24,6,In Progress
+CMP1438,Trans,Electricity,Low,2023-10-14,11,Resolved
+CMP1439,Road ,Road,Low,2024-03-30,19,Pending
+CMP1440,Footp,Road,Medium,2024-03-19,10,In Progress
+CMP1441,Noise,General,Low,2023-12-15,19,Pending
+CMP1442,Tree ,General,Medium,2023-06-25,5,Pending
+CMP1443,Unaut,General,Medium,2023-11-20,9,Resolved
+CMP1444,Large,Road,Medium,2023-03-28,6,In Progress
+CMP1445,No el,Electricity,Low,2023-07-26,23,Pending
+CMP1446,Waste,Garbage,Medium,2024-05-01,10,Resolved
+CMP1447,Road ,Road,Medium,2023-06-26,7,Pending
+CMP1448,Stree,Electricity,Low,2024-02-26,17,Resolved
+CMP1449,Footp,Road,Low,2023-12-18,14,Resolved
+CMP1450,Divid,Road,High,2024-01-08,2,Resolved
+CMP1451,Frequ,Electricity,Medium,2023-11-30,12,Resolved
+CMP1452,No ga,Garbage,Medium,2023-12-01,7,Resolved
+CMP1453,Water,Water,Medium,2023-08-31,11,In Progress
+CMP1454,Power,Electricity,Medium,2023-05-19,8,In Progress
+CMP1455,Encro,General,Medium,2024-02-06,8,Resolved
+CMP1456,Garba,Garbage,Medium,2023-07-29,9,Pending
+CMP1457,Frequ,Electricity,Low,2023-01-02,14,Resolved
+CMP1458,Water,Water,Medium,2023-02-08,8,In Progress
+CMP1459,Water,Water,Low,2023-02-21,14,Resolved
+CMP1460,Water,Water,High,2023-01-05,4,Resolved
+CMP1461,Expos,Electricity,Low,2023-02-17,20,Pending
+CMP1462,No st,Road,Low,2023-07-17,16,In Progress
+CMP1463,Waste,Garbage,Medium,2024-03-08,10,Resolved
+CMP1464,Water,Water,Low,2023-07-14,19,Pending
+CMP1465,Stray,General,Low,2023-07-30,18,Pending
+CMP1466,Water,Water,Medium,2023-12-09,11,Pending
+CMP1467,Noise,General,Low,2023-12-13,23,In Progress
+CMP1468,Illeg,Garbage,Medium,2023-03-22,8,In Progress
+CMP1469,Stray,Garbage,Low,2023-06-19,17,Pending
+CMP1470,Low w,Water,Medium,2024-02-15,9,In Progress
+CMP1471,Overf,Garbage,Medium,2024-01-17,5,In Progress
+CMP1472,Water,Water,Medium,2024-02-10,6,In Progress
+CMP1473,Tree ,General,Low,2023-07-06,26,Resolved
+CMP1474,No el,Electricity,Low,2023-07-06,28,In Progress
+CMP1475,Overf,Garbage,Low,2023-11-21,18,Pending
+CMP1476,Publi,General,Low,2024-01-03,22,In Progress
+CMP1477,Overf,Garbage,Medium,2024-03-12,10,Pending
+CMP1478,No el,Electricity,Low,2024-03-04,30,In Progress
+CMP1479,Noise,General,Low,2023-03-10,25,Pending
+CMP1480,No wa,Water,Low,2024-02-04,19,Resolved
+CMP1481,Encro,General,Low,2023-07-16,15,Pending
+CMP1482,Illeg,General,Low,2023-03-10,11,Resolved
+CMP1483,No ga,Garbage,Medium,2023-11-16,10,In Progress
+CMP1484,Speed,Road,Low,2024-01-25,16,Pending
+CMP1485,Unaut,General,Low,2023-08-05,12,Resolved
+CMP1486,Noise,General,High,2023-04-13,2,Pending
+CMP1487,Trans,Electricity,Low,2023-10-05,14,Resolved
+CMP1488,Divid,Road,Medium,2023-10-15,14,Pending
+CMP1489,Trans,Electricity,Low,2024-05-14,24,In Progress
+CMP1490,Large,Road,Low,2024-04-11,19,In Progress
+CMP1491,Road ,Road,Medium,2023-02-08,13,Resolved
+CMP1492,Stree,Electricity,Low,2023-03-08,20,Resolved
+CMP1493,Tree ,General,Medium,2023-11-02,7,Resolved
+CMP1494,Tree ,General,Low,2023-06-12,27,In Progress
+CMP1495,Elect,Electricity,Medium,2023-10-02,11,Pending
+CMP1496,Sewag,Water,Low,2023-04-22,14,In Progress
+CMP1497,Unaut,General,Low,2024-04-08,19,In Progress
+CMP1498,Illeg,General,Medium,2023-10-04,7,In Progress
+CMP1499,Large,Road,Low,2023-06-01,13,In Progress
